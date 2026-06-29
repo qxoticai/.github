@@ -24,6 +24,8 @@ We're building **Jota** to be the JVM's missing AI substrate: building blocks th
 | [**gguf**](https://github.com/qxoticai/qxotic/tree/main/gguf) | Native read/write for llama.cpp's GGUF model format |
 | [**safetensors**](https://github.com/qxoticai/qxotic/tree/main/safetensors) | Native read/write for HuggingFace's Safetensors format |
 | [**Tok'n'Roll (toknroll)**](https://github.com/qxoticai/qxotic/tree/main/toknroll) | TikToken-compatible + customizable BPE tokenizers for popular LLM models |
+| [**jinfer**](./jinfer) | JVM (LLM) Inference Engine |
+| [**jam**](./jam) | **FAST** native quantized matrix multiplication for CPUs |
 
 **Jota** provides the computational foundation, abstracts hardware complexity behind a unified Tensor API. Write once, accelerate everywhere, from embedded devices to data center GPUs, without leaving the safety of the JVM.
 
