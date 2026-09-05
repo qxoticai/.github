@@ -1,57 +1,33 @@
 <div align="center">
 
-# Quixotic AI
+# [Quixotic AI](https://qxotic.ai)
 
-**AI sovereignty for the world's most trusted runtime.**
+**AI sovereignty for the JVM.**
 
+Global finance, big data platforms, and critical enterprise infrastructure run on the JVM.  
+Some would call bringing native AI to the JVM, **[quixotic](https://en.wiktionary.org/wiki/quixotic#English)**.  
+We accepted the challenge and made it our mission.
 
-The JVM powers global finance, big data platforms, and mission-critical enterprise infrastructure.  
-It deserves an AI stack built to the same standard. 
-
-We're building **Jota** to be the JVM's missing AI substrate: building blocks that let Java run AI at native-speed without sacrificing the portability and reliability the platform is famous for.
+<a href="https://www.graalvm.org/latest/reference-manual/native-image/"><img src="https://img.shields.io/badge/GraalVM-Native_Image-F29111?labelColor=00758F" alt="GraalVM Native Image"></a>
+<a href="https://x.com/qxoticai"><img src="https://img.shields.io/badge/-grey?logo=X" alt="Quixotic AI on X"></a>
+<a href="https://bsky.app/profile/qxotic.ai"><img src="https://img.shields.io/badge/-0085FF?logo=bluesky&logoColor=f5f5f5" alt="Quixotic AI on Bluesky"></a>
 
 </div>
 
 ---
 
-### 🏗️ The Stack
-
-**qxotic** is a modular AI stack, it provides the following standalone components:
+### The Quixotic AI Stack
 
 | Module | Purpose |
 |--------|---------|
-| [**jota**](https://github.com/qxoticai/qxotic/tree/main/jota) | Multi-backend tensor engine (Panama, C, CUDA, HIP, Metal, OpenCL, Mojo) |
-| [**gguf**](https://github.com/qxoticai/qxotic/tree/main/gguf) | Native read/write for llama.cpp's GGUF model format |
-| [**safetensors**](https://github.com/qxoticai/qxotic/tree/main/safetensors) | Native read/write for HuggingFace's Safetensors format |
-| [**Tok'n'Roll (toknroll)**](https://github.com/qxoticai/qxotic/tree/main/toknroll) | TikToken-compatible + customizable BPE tokenizers for popular LLM models |
-| [**jinfer**](https://github.com/qxoticai/qxotic/tree/main/jinfer) | JVM (LLM) Inference Engine |
-| [**jam**](https://github.com/qxoticai/qxotic/tree/main/jam) | **FAST** native quantized matrix multiplication for CPUs |
+| [**jinfer**](https://github.com/qxoticai/qxotic/tree/main/jinfer) | Fast inference engine for the JVM |
+| [**Tok'n'Roll (toknroll)**](https://github.com/qxoticai/qxotic/tree/main/toknroll) | Tokenizers for popular LLMs |
+| [**gguf**](https://github.com/qxoticai/qxotic/tree/main/gguf) | Read and write llama.cpp's GGUF model format |
+| [**safetensors**](https://github.com/qxoticai/qxotic/tree/main/safetensors) | Read and write HuggingFace's Safetensors format |
+| [**jota**](https://github.com/qxoticai/qxotic/tree/main/jota) | Multi-backend tensor engine (Java, C, CUDA, HIP, Metal, OpenCL, Mojo) |
 
-**Jota** provides the computational foundation, abstracts hardware complexity behind a unified Tensor API. Write once, accelerate everywhere, from embedded devices to data center GPUs, without leaving the safety of the JVM.
-
-First-class support for **GraalVM's Native Image**. On JVM, Jota's host backend defaults to Panama (JIT-compiled Java),
-on Native Image it uses the C backend instead. Except for Panama, all backends are supported
-out-of-the-box on Native Image with minimal overhead e.g. a simple Mandelbrot demo with ALL backends
-included is just ~22MB. 
+The Quixotic AI stack provides first-class support for GraalVM's Native Image.
 
 ---
 
-Quixotic AI is the evolution/realization of **[llama4j](https://llama4j.com)** a complete set of standalone JVM components for AI.
-
----
-
-### ⚡ Current Status
-
-**Experimental. Evolving. Under heavy development.**
-
----
-
-### 🌍 Connect
-
-- 🌐 [qxotic.ai](https://qxotic.ai)
-- 🐦 [@qxoticai](https://x.com/qxoticai)
-- 🦋 [@qxotic.ai](https://bsky.app/profile/qxotic.ai)
-
----
-
-*Built in Switzerland. Accelerating (on) the JVM.*
+*Built in 🇨🇭 Switzerland. Accelerating (on) the JVM.*
