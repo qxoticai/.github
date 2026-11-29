@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://qxotic.ai"><img src="https://raw.githubusercontent.com/qxoticai/assets/main/qxotic/banner.png?v=3" width="100%" alt="Quixotic AI: AI in a jar, AI sovereignty for the JVM"></a>
+<a href="https://qxotic.ai"><img src="https://raw.githubusercontent.com/qxoticai/assets/main/qxotic/banner.png?v=4" width="100%" alt="Quixotic AI"></a>
 
 Java runs the critical software the world depends on. Now it runs AI too.<br>
 Some called AI on the JVM, **[quixotic](https://en.wiktionary.org/wiki/quixotic#English)**. We accepted the challenge and made it our mission.
