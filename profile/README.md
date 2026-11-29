@@ -19,7 +19,7 @@ Some called AI on the JVM, **[quixotic](https://en.wiktionary.org/wiki/quixotic#
 
 ---
 
-### Pure Java. Native speed.
+### Java-first. Native speed.
 
 **jinfer** runs LLMs, vision, speech and embedding models as a library, inside the JVM process. No model server, no network calls, no per-token bill. Prompts and data stay in your application.
 
