@@ -43,7 +43,7 @@ Prompts and data stay in your application.
 
 - **Native speed.** 2x faster prompt processing than `llama.cpp` on CPU (geometric mean over 182 configurations, up to 3.9x), decode on par ([benchmarks](https://qxotic.ai/#benchmarks)).
 - **Fits your stack.** First-class providers for [Spring AI](https://github.com/qxoticai/qxotic/blob/main/jinfer/jinfer-spring-ai/README.md) and [LangChain4j](https://github.com/qxoticai/qxotic/blob/main/jinfer/jinfer-langchain4j/README.md), an OpenAI-compatible server, and [C and Python bindings](https://github.com/qxoticai/qxotic/blob/main/jinfer/jinfer-native/README.md).
-- **Broad model support.** Gemma, Qwen, GPT-OSS, Llama, Granite, Nemotron, LFM, MiniCPM and more, loaded from GGUF.
+- **Broad model support.** Gemma, Qwen, GPT-OSS, LFM, MiniCPM, Llama, Granite, Nemotron and more, loaded from GGUF.
 - **One binary.** First-class [GraalVM Native Image](https://www.graalvm.org/latest/reference-manual/native-image/) support.
 
 Run it in Java:
