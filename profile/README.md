@@ -74,7 +74,6 @@ jbang jinfer@qxoticai chat -m LiquidAI/LFM2.5-350M-GGUF:Q8_0
 | [**jota**](https://github.com/qxoticai/qxotic/tree/main/jota) | Tensor engine | Common tensor API for Java, C, CUDA, HIP, Metal, OpenCL and Mojo |
 | [**gguf**](https://github.com/qxoticai/qxotic/tree/main/gguf) | GGUF reader/writer | `llama.cpp` model format, pure Java, zero dependencies |
 | [**safetensors**](https://github.com/qxoticai/qxotic/tree/main/safetensors) | Safetensors reader/writer | Hugging Face model format, pure Java, zero dependencies |
-| [**json**](https://github.com/qxoticai/qxotic/tree/main/json) | JSON parser/printer | Strict RFC 8259, ~25 KB, zero dependencies, zero reflection |
 
 Each module is usable on its own. All are open source under Apache 2.0.
 
