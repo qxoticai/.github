@@ -52,7 +52,7 @@ Run it in Java:
 try (var model = JinferChatModel.builder()
         .model("LiquidAI/LFM2.5-350M-GGUF:Q8_0")
         .build()) {
-    System.out.println(model.chat("Explain virtual threads in one sentence."));
+    System.out.println(model.chat("Explain why 'it works on my machine' is finally a feature."));
 }
 ```
 
